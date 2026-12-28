@@ -258,6 +258,7 @@ footer span { font-weight: 700; margin-right: auto }
 #activity tbody th { color:var(--secondary); width:7%; padding-top:.84em; white-space:nowrap; font-weight:400; font-size:.85em; font-variant-numeric:tabular-nums }
 #activity td:first-of-type { width:18%; color:var(--secondary) }
 #activity td:nth-of-type(2) { width:30%; font-weight:600 }
+#activity .outside::after { display:inline; margin:0; content:"\00a0↗"; white-space:nowrap }
 #activity tbody tr:hover > td { background:#f6f8fc }
 @media(max-width:1120px){
  body:has(#activity) header { flex-wrap:wrap }
@@ -270,7 +271,7 @@ footer span { font-weight: 700; margin-right: auto }
  #activity tbody tr > * { width:auto; padding:0; border:0 }
  #activity tbody tr > td { grid-column:2; width:auto }
  #activity tbody tr > th { grid-column:1; grid-row:1; font-size:12px }
- #activity tbody td:first-of-type { font-size:13px }
+ #activity tbody td:first-of-type { font-size:13px; width:auto }
  #activity tbody tr:not(:first-child) { margin-left:50px; grid-template-columns:1fr }
  #activity tbody tr:not(:first-child) > td { grid-column:1 }
 
