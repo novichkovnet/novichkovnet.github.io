@@ -249,3 +249,34 @@ footer span { font-weight: 700; margin-right: auto }
   .year, .row { break-inside: avoid }
   h3 { break-after: avoid }
 }
+
+#activity { padding-bottom: 36px }
+#activity table { width:100%; border-collapse:collapse; text-align:left; font-size:clamp(15px,1.32vw,18px); line-height:1.35 }
+#activity :is(th,td) { padding: .7em 1.2em .7em 0; vertical-align:top; border-bottom:1px solid var(--line) }
+#activity tr > :last-child { padding-right:0 }
+#activity thead { color:var(--secondary); font-size:.86em }
+#activity tbody th { color:var(--secondary); width:7%; padding-top:.84em; white-space:nowrap; font-weight:400; font-size:.85em; font-variant-numeric:tabular-nums }
+#activity td:first-of-type { width:18%; color:var(--secondary) }
+#activity td:nth-of-type(2) { width:30%; font-weight:600 }
+#activity tbody tr:hover > td { background:#f6f8fc }
+@media(max-width:1120px){
+ body:has(#activity) header { flex-wrap:wrap }
+ body:has(#activity) nav { order:1; width:100%; flex-wrap:wrap; max-width:none }
+}
+@media(max-width:850px){
+ #activity :is(table,tbody) { display:block }
+ #activity thead { position:absolute; clip-path:inset(100%); width:1px; height:1px; overflow:hidden }
+ #activity tbody tr { display:grid; grid-template-columns:40px 1fr; gap:4px 10px; padding:14px 0; border-top:1px solid var(--line) }
+ #activity tbody tr > * { width:auto; padding:0; border:0 }
+ #activity tbody tr > td { grid-column:2; width:auto }
+ #activity tbody tr > th { grid-column:1; grid-row:1; font-size:12px }
+ #activity tbody td:first-of-type { font-size:13px }
+ #activity tbody tr:not(:first-child) { margin-left:50px; grid-template-columns:1fr }
+ #activity tbody tr:not(:first-child) > td { grid-column:1 }
+
+ #activity td:nth-of-type(2) { font-size:17px }
+}
+
+@media(max-width:850px){ #activity tbody tr td:nth-of-type(2) { width:auto } }
+
+#activity tbody td:last-child { color: #596e8f }
