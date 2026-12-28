@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" fill="none" stroke="#1b3544">
+<g stroke-width=".7" opacity=".53" stroke-dasharray="3 4">
+<circle cx="200" cy="165" r="151"/>
+<path d="M200 1V329M5 165H395M38 278L362 52"/>
+</g>
+<g transform="translate(200 165) rotate(-35)" stroke-width=".96">
+<ellipse rx="49" ry="96.00" transform="translate(-103.00 0.00) rotate(-18.00)"/>
+<ellipse rx="49" ry="95.95" transform="translate(-100.22 2.04) rotate(-13.93)"/>
+<ellipse rx="49" ry="95.81" transform="translate(-97.43 4.06) rotate(-9.89)"/>
+<ellipse rx="49" ry="95.58" transform="translate(-94.65 6.05) rotate(-5.91)"/>
+<ellipse rx="49" ry="95.26" transform="translate(-91.86 8.00) rotate(-2.01)"/>
+<ellipse rx="49" ry="94.85" transform="translate(-89.08 9.89) rotate(1.77)"/>
+<ellipse rx="49" ry="94.35" transform="translate(-86.30 11.70) rotate(5.41)"/>
+<ellipse rx="49" ry="93.77" transform="translate(-83.51 13.44) rotate(8.88)"/>
+<ellipse rx="49" ry="93.11" transform="translate(-80.73 15.08) rotate(12.15)"/>
+<ellipse rx="49" ry="92.39" transform="translate(-77.95 16.61) rotate(15.21)"/>
+<ellipse rx="49" ry="91.59" transform="translate(-75.16 18.02) rotate(18.03)"/>
+<ellipse rx="49" ry="90.73" transform="translate(-72.38 19.30) rotate(20.59)"/>
+<ellipse rx="49" ry="89.82" transform="translate(-69.59 20.44) rotate(22.87)"/>
+<ellipse rx="49" ry="88.85" transform="translate(-66.81 21.43) rotate(24.86)"/>
+<ellipse rx="49" ry="87.85" transform="translate(-64.03 22.27) rotate(26.54)"/>
+<ellipse rx="49" ry="86.81" transform="translate(-61.24 22.95) rotate(27.90)"/>
+<ellipse rx="49" ry="85.74" transform="translate(-58.46 23.46) rotate(28.92)"/>
+<ellipse rx="49" ry="84.65" transform="translate(-55.68 23.81) rotate(29.61)"/>
+<ellipse rx="49" ry="83.55" transform="translate(-52.89 23.98) rotate(29.96)"/>
+<ellipse rx="49" ry="82.45" transform="translate(-50.11 23.98) rotate(29.96)"/>
+<ellipse rx="49" ry="81.35" transform="translate(-47.32 23.81) rotate(29.61)"/>
+<ellipse rx="49" ry="80.26" transform="translate(-44.54 23.46) rotate(28.92)"/>
+<ellipse rx="49" ry="79.19" transform="translate(-41.76 22.95) rotate(27.90)"/>
+<ellipse rx="49" ry="78.15" transform="translate(-38.97 22.27) rotate(26.54)"/>
+<ellipse rx="49" ry="77.15" transform="translate(-36.19 21.43) rotate(24.86)"/>
+<ellipse rx="49" ry="76.18" transform="translate(-33.41 20.44) rotate(22.87)"/>
+<ellipse rx="49" ry="75.27" transform="translate(-30.62 19.30) rotate(20.59)"/>
+<ellipse rx="49" ry="74.41" transform="translate(-27.84 18.02) rotate(18.03)"/>
+<ellipse rx="49" ry="73.61" transform="translate(-25.05 16.61) rotate(15.21)"/>
+<ellipse rx="49" ry="72.89" transform="translate(-22.27 15.08) rotate(12.15)"/>
+<ellipse rx="49" ry="72.23" transform="translate(-19.49 13.44) rotate(8.88)"/>
+<ellipse rx="49" ry="71.65" transform="translate(-16.70 11.70) rotate(5.41)"/>
+<ellipse rx="49" ry="71.15" transform="translate(-13.92 9.89) rotate(1.77)"/>
+<ellipse rx="49" ry="70.74" transform="translate(-11.14 8.00) rotate(-2.01)"/>
+<ellipse rx="49" ry="70.42" transform="translate(-8.35 6.05) rotate(-5.91)"/>
+<ellipse rx="49" ry="70.19" transform="translate(-5.57 4.06) rotate(-9.89)"/>
+<ellipse rx="49" ry="70.05" transform="translate(-2.78 2.04) rotate(-13.93)"/>
+<ellipse rx="49" ry="70.00" transform="translate(0.00 0.00) rotate(-18.00)"/>
+<ellipse rx="49" ry="70.05" transform="translate(2.78 -2.04) rotate(-22.07)"/>
+<ellipse rx="49" ry="70.19" transform="translate(5.57 -4.06) rotate(-26.11)"/>
+<ellipse rx="49" ry="70.42" transform="translate(8.35 -6.05) rotate(-30.09)"/>
+<ellipse rx="49" ry="70.74" transform="translate(11.14 -8.00) rotate(-33.99)"/>
+<ellipse rx="49" ry="71.15" transform="translate(13.92 -9.89) rotate(-37.77)"/>
+<ellipse rx="49" ry="71.65" transform="translate(16.70 -11.70) rotate(-41.41)"/>
+<ellipse rx="49" ry="72.23" transform="translate(19.49 -13.44) rotate(-44.88)"/>
+<ellipse rx="49" ry="72.89" transform="translate(22.27 -15.08) rotate(-48.15)"/>
+<ellipse rx="49" ry="73.61" transform="translate(25.05 -16.61) rotate(-51.21)"/>
+<ellipse rx="49" ry="74.41" transform="translate(27.84 -18.02) rotate(-54.03)"/>
+<ellipse rx="49" ry="75.27" transform="translate(30.62 -19.30) rotate(-56.59)"/>
+<ellipse rx="49" ry="76.18" transform="translate(33.41 -20.44) rotate(-58.87)"/>
+<ellipse rx="49" ry="77.15" transform="translate(36.19 -21.43) rotate(-60.86)"/>
+<ellipse rx="49" ry="78.15" transform="translate(38.97 -22.27) rotate(-62.54)"/>
+<ellipse rx="49" ry="79.19" transform="translate(41.76 -22.95) rotate(-63.90)"/>
+<ellipse rx="49" ry="80.26" transform="translate(44.54 -23.46) rotate(-64.92)"/>
+<ellipse rx="49" ry="81.35" transform="translate(47.32 -23.81) rotate(-65.61)"/>
+<ellipse rx="49" ry="82.45" transform="translate(50.11 -23.98) rotate(-65.96)"/>
+<ellipse rx="49" ry="83.55" transform="translate(52.89 -23.98) rotate(-65.96)"/>
+<ellipse rx="49" ry="84.65" transform="translate(55.68 -23.81) rotate(-65.61)"/>
+<ellipse rx="49" ry="85.74" transform="translate(58.46 -23.46) rotate(-64.92)"/>
+<ellipse rx="49" ry="86.81" transform="translate(61.24 -22.95) rotate(-63.90)"/>
+<ellipse rx="49" ry="87.85" transform="translate(64.03 -22.27) rotate(-62.54)"/>
+<ellipse rx="49" ry="88.85" transform="translate(66.81 -21.43) rotate(-60.86)"/>
+<ellipse rx="49" ry="89.82" transform="translate(69.59 -20.44) rotate(-58.87)"/>
+<ellipse rx="49" ry="90.73" transform="translate(72.38 -19.30) rotate(-56.59)"/>
+<ellipse rx="49" ry="91.59" transform="translate(75.16 -18.02) rotate(-54.03)"/>
+<ellipse rx="49" ry="92.39" transform="translate(77.95 -16.61) rotate(-51.21)"/>
+<ellipse rx="49" ry="93.11" transform="translate(80.73 -15.08) rotate(-48.15)"/>
+<ellipse rx="49" ry="93.77" transform="translate(83.51 -13.44) rotate(-44.88)"/>
+<ellipse rx="49" ry="94.35" transform="translate(86.30 -11.70) rotate(-41.41)"/>
+<ellipse rx="49" ry="94.85" transform="translate(89.08 -9.89) rotate(-37.77)"/>
+<ellipse rx="49" ry="95.26" transform="translate(91.86 -8.00) rotate(-33.99)"/>
+<ellipse rx="49" ry="95.58" transform="translate(94.65 -6.05) rotate(-30.09)"/>
+<ellipse rx="49" ry="95.81" transform="translate(97.43 -4.06) rotate(-26.11)"/>
+<ellipse rx="49" ry="95.95" transform="translate(100.22 -2.04) rotate(-22.07)"/>
+<ellipse rx="49" ry="96.00" transform="translate(103.00 -0.00) rotate(-18.00)"/>
+</g>
+<g stroke="#af3827" stroke-width="1.7" transform="translate(200 165) rotate(-53)">
+<ellipse rx="49" ry="70"/>
+<path d="M0 -84V84M-64 0H64" stroke-width=".85"/>
+<g fill="#af3827"><circle cy="-70" r="3"/><circle cy="70" r="3"/><circle r="2"/></g>
+</g>
+</svg>

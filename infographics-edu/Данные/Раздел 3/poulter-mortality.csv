@@ -1,0 +1,169 @@
+﻿Страна,Код страны,Уровень дохода,Материнская смертность в 2017 году на 100 000 живорождений
+Afghanistan,AFG,Низкий,638
+Albania,ALB,Средний,15
+Algeria,DZA,Средний,112
+Angola,AGO,Средний,241
+Argentina,ARG,Средний,39
+Armenia,ARM,Средний,26
+Australia,AUS,Высокий,6
+Austria,AUT,Высокий,5
+Azerbaijan,AZE,Средний,26
+Bahamas,BHS,Высокий,70
+Bahrain,BHR,Высокий,14
+Bangladesh,BGD,Средний,173
+Barbados,BRB,Высокий,27
+Belarus,BLR,Средний,2
+Belgium,BEL,Высокий,5
+Belize,BLZ,Средний,36
+Benin,BEN,Низкий,397
+Bhutan,BTN,Средний,183
+Bolivia,BOL,Средний,155
+Bosnia and Herzegovina,BIH,Средний,10
+Botswana,BWA,Средний,144
+Brazil,BRA,Средний,60
+Brunei,BRN,Высокий,10
+Bulgaria,BGR,Средний,320
+Burkina Faso,BFA,Низкий,548
+Cabo Verde,CPV,Средний,58
+Cambodia,KHM,Средний,160
+Cameroon,CMR,Средний,529
+Canada,CAN,Высокий,10
+Central African Republic,CAF,Низкий,829
+Chad,TCD,Низкий,1140
+Chile,CHL,Высокий,13
+China,CHN,Средний,29
+Colombia,COL,Средний,83
+Comoros,COM,Низкий,273
+Congo (Dem. Rep.),COD,Низкий,473
+Congo (Rep.),COG,Средний,378
+Costa Rica,CRI,Средний,27
+Cote d'Ivoire,CIV,Средний,617
+Croatia,HRV,Средний,8
+Cuba,CUB,Средний,36
+Cyprus,CYP,Высокий,6
+Czech Republic,CZE,Высокий,3
+Denmark,DNK,Высокий,4
+Djibouti,DJI,Средний,248
+Dominican Republic,DOM,Средний,95
+Ecuador,ECU,Средний,59
+Egypt,EGY,Средний,37
+El Salvador,SLV,Средний,46
+Equatorial Guinea,GNQ,Средний,301
+Eritrea,ERI,Низкий,480
+Estonia,EST,Высокий,9
+Eswatini,SWZ,Средний,437
+Ethiopia,ETH,Низкий,401
+Fiji,FJI,Средний,34
+Finland,FIN,Высокий,3
+France,FRA,Высокий,8
+Gabon,GAB,Средний,252
+Gambia,GMB,Низкий,597
+Georgia,GEO,Средний,25
+Germany,DEU,Высокий,7
+Ghana,GHA,Средний,308
+Greece,GRC,Высокий,3
+Guatemala,GTM,Средний,95
+Guinea,GIN,Низкий,576
+Guinea-Bissau,GNB,Низкий,667
+Guyana,GUY,Средний,169
+Haiti,HTI,Низкий,480
+Honduras,HND,Средний,65
+Hungary,HUN,Высокий,12
+Iceland,ISL,Высокий,4
+India,IND,Средний,145
+Indonesia,IDN,Средний,177
+Iran,IRN,Средний,16
+Iraq,IRQ,Средний,79
+Ireland,IRL,Высокий,5
+Israel,ISR,Высокий,3
+Italy,ITA,Высокий,2
+Jamaica,JAM,Средний,80
+Japan,JPN,Высокий,5
+Jordan,JOR,Средний,46
+Kazakhstan,KAZ,Средний,10
+Kenya,KEN,Средний,342
+Korea (Dem. People’s Rep.),PRK,Низкий,89
+Korea (Rep.),KOR,Высокий,11
+Kuwait,KWT,Высокий,12
+Kyrgyzstan,KGZ,Средний,60
+Laos,LAO,Средний,185
+Latvia,LVA,Высокий,19
+Lebanon,LBN,Средний,29
+Lesotho,LSO,Средний,544
+Liberia,LBR,Низкий,661
+Libya,LBY,Средний,72
+Lithuania,LTU,Высокий,8
+Luxembourg,LUX,Высокий,5
+Madagascar,MDG,Низкий,335
+Malawi,MWI,Низкий,349
+Malaysia,MYS,Средний,29
+Maldives,MDV,Средний,53
+Mali,MLI,Низкий,562
+Malta,MLT,Высокий,6
+Mauritania,MRT,Средний,766
+Mauritius,MUS,Средний,61
+Mexico,MEX,Средний,33
+Moldova,MDA,Средний,19
+Montenegro,MNE,Средний,45
+Morocco,MAR,Средний,70
+Mozambique,MOZ,Низкий,289
+Myanmar,MMR,Средний,250
+Namibia,NAM,Средний,195
+Nepal,NPL,Низкий,186
+Netherlands,NLD,Высокий,5
+New Zealand,NZL,Высокий,9
+Nicaragua,NIC,Средний,98
+Niger,NER,Низкий,509
+Nigeria,NGA,Средний,917
+Norway,NOR,Высокий,2
+Oman,OMN,Высокий,19
+Pakistan,PAK,Средний,140
+Panama,PAN,Средний,52
+Papua New Guinea,PNG,Средний,145
+Paraguay,PRY,Средний,129
+Peru,PER,Средний,88
+Philippines,PHL,Средний,121
+Poland,POL,Высокий,2
+Portugal,PRT,Высокий,8
+Qatar,QAT,Высокий,9
+Romania,ROU,Средний,19
+Russia,RUS,Средний,17
+Rwanda,RWA,Низкий,248
+Saudi Arabia,SAU,Высокий,17
+Senegal,SEN,Низкий,315
+Serbia,SRB,Средний,12
+Sierra Leone,SLE,Низкий,1120
+Singapore,SGP,Высокий,8
+Slovakia,SVK,Высокий,5
+Slovenia,SVN,Высокий,7
+Solomon Islands,SLB,Средний,104
+Somalia,SOM,Низкий,829
+South Africa,ZAF,Средний,119
+South Sudan,SSD,Низкий,1150
+Spain,ESP,Высокий,4
+Sri Lanka,LKA,Средний,36
+Sudan,SDN,Средний,295
+Suriname,SUR,Средний,120
+Sweden,SWE,Высокий,4
+Switzerland,CHE,Высокий,5
+Syria,SYR,Средний,31
+Tajikistan,TJK,Средний,17
+Tanzania,TZA,Низкий,524
+Thailand,THA,Средний,37
+Timor-Leste,TLS,Средний,142
+Togo,TGO,Низкий,396
+Trinidad and Tobago,TTO,Высокий,67
+Tunisia,TUN,Средний,43
+Turkiye,TUR,Средний,17
+Turkmenistan,TKM,Средний,7
+Ukraine,UKR,Средний,19
+United Arab Emirates,ARE,Высокий,3
+United Kingdom,GBR,Высокий,7
+United States,USA,Высокий,19
+Uruguay,URY,Высокий,17
+Uzbekistan,UZB,Средний,29
+Venezuela,VEN,Средний,125
+Vietnam,VNM,Средний,43
+Yemen,YEM,Средний,164
+Zambia,ZMB,Средний,213
+Zimbabwe,ZWE,Низкий,458
