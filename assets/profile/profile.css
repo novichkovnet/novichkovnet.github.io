@@ -63,6 +63,14 @@ nav a:is(:hover, :focus-visible), footer a:is(:hover, :focus-visible) { backgrou
 .portfolio { font-weight: 650; color: var(--red); white-space: nowrap }
 .portfolio:hover { color: var(--ink) }
 
+.actions, .languages { display: flex; align-items: center }
+.actions { gap: clamp(16px, 2.2vw, 36px) }
+.languages { font-size: .92em; font-weight: 650; gap: .42em }
+.languages [aria-hidden] { color: var(--line); font-weight: 400 }
+.languages [aria-current] { color: var(--ink) }
+.languages a { color: var(--red); padding: 8px 0 }
+.languages a:hover { text-decoration: underline; text-underline-offset: .23em }
+
 /* Заголовок и проекты */
 .intro {
   position: relative;
@@ -199,6 +207,15 @@ footer span { font-weight: 700; margin-right: auto }
   dd { margin-top: 3px }
   dd + dt { margin-top: 18px }
   .year { grid-template-columns: 3.4em 1fr }
+}
+@media (max-width: 430px) {
+  .actions { gap: 12px }
+  .languages { gap: .25em }
+  .subject { font-size: 12px }
+  header { gap: 10px; font-size: 13px }
+}
+@media (max-width: 380px) {
+  .subject span { max-width: 6em }
 }
 @media (max-width: 360px) {
   header { font-size: 13px }
